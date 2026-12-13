@@ -28,7 +28,7 @@ Anne bavulu hazırladı, sıra sende. Eşyaları bavula sığdır, İstanbul'dan
 <p align="center">
   <a href="https://apps.apple.com/tr/app/bavul-t%C3%BCrkiye-turu/id6838703108"><b>📱 App Store'dan indir</b></a>
   &nbsp;·&nbsp;
-  <a href="https://oguzhancaglar127-debug.github.io"><b>🌐 Web sitesi</b></a>
+  <a href="https://bavul.github.io"><b>🌐 bavul.github.io</b></a>&nbsp;·&nbsp;<a href="https://github.com/bavul"><b>🧳 github.com/bavul</b></a>
 </p>
 
 ---
