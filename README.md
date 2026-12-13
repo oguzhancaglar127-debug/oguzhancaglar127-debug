@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://oguzhancaglar127-debug.github.io/img/icon.png" width="110" alt="Bavul: Türkiye Turu">
+<img src="img/icon.png" width="110" alt="Bavul: Türkiye Turu">
 
 # Merhaba, ben Oğuzhan 👋
 
@@ -15,9 +15,9 @@ Bağımsız oyun geliştiriciyim. Telefonda oynanan, sıcak ve bizden oyunlar ya
 Anne bavulu hazırladı, sıra sende. Eşyaları bavula sığdır, İstanbul'dan Hatay'a 16 şehri gez.
 
 <p align="center">
-  <img src="https://oguzhancaglar127-debug.github.io/img/1-ana-sayfa.jpg" width="200" alt="Ana sayfa">
-  <img src="https://oguzhancaglar127-debug.github.io/img/3-anne-bavulu.jpg" width="200" alt="Anne Bavulu">
-  <img src="https://oguzhancaglar127-debug.github.io/img/2-yolculuk.jpg" width="200" alt="Yolculuk">
+  <img src="img/1-ana-sayfa.jpg" width="200" alt="Ana sayfa">
+  <img src="img/3-anne-bavulu.jpg" width="200" alt="Anne Bavulu">
+  <img src="img/2-yolculuk.jpg" width="200" alt="Yolculuk">
 </p>
 
 - **Anne Bavulu:** 112 el yapımı bulmaca. Her eşyanın bir şekli var: çevir, yerleştir, boşluk bırakma.
